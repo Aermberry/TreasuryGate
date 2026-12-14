@@ -6,9 +6,9 @@
   "notes": "Portable build: data is stored in the 'data' folder next to the app. The browser extension is bundled in the 'extension' folder. CLI shim 'mdm' launches the download manager; 'mdm-cli' is the command-line interface.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/MisterDownloadManager-$version-portable.zip",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-portable.zip",
       "hash": "dc854808602f54776d2e479b3093751d79c81e573283c25b8fe61a342fad854c",
-      "extract_dir": "MisterDownloadManager-$version-portable"
+      "extract_dir": "MisterDownloadManager-0.6.0-portable"
     }
   },
   "bin": [
