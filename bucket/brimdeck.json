@@ -1,13 +1,13 @@
 {
-    "version": "1.4.1",
+    "version": "1.4.2",
     "description": "A Dynamic Island for Windows 11 with AI coding tool quotas, usage tracking, music controls, and more.",
     "homepage": "https://github.com/MoFeng2223/BrimDeck",
     "license": "Apache-2.0",
     "notes": "Requires Windows 11 x64 (Windows 10 2004+ has limited support). The build is self-contained (.NET 10), no runtime dependency. Settings and data live in %LOCALAPPDATA%\\BrimDeck. The optional 'Enhanced sensors' feature additionally needs PawnIO (winget) plus an elevated prompt; the app downloads its sensor service itself.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MoFeng2223/BrimDeck/releases/download/v1.4.1/BrimDeck-1.4.1-Portable-x64.zip",
-            "hash": "1896c24267d9d72351bf5be612ebca1029a0044c300b660c4285e106ad667f70",
+            "url": "https://github.com/MoFeng2223/BrimDeck/releases/download/v1.4.2/BrimDeck-1.4.2-Portable-x64.zip",
+            "hash": "b47aa5bf4f5f0dcdaa74b44fd78ae904e76f2349efd3220e092dd97d72a45ad9",
             "extract_dir": "BrimDeck"
         }
     },
