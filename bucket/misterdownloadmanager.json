@@ -1,45 +1,45 @@
 {
-  "version": "0.6.0",
-  "description": "The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux.",
-  "homepage": "https://github.com/anefzaoui/misterdownloadmanager",
-  "license": "GPL-3.0",
-  "notes": "Portable build: data is stored in the 'data' folder next to the app. The browser extension is bundled in the 'extension' folder. CLI shim 'mdm' launches the download manager; 'mdm-cli' is the command-line interface.",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-portable.zip",
-      "hash": "dc854808602f54776d2e479b3093751d79c81e573283c25b8fe61a342fad854c",
-      "extract_dir": "MisterDownloadManager-0.6.0-portable"
-    }
-  },
-  "bin": [
-    [
-      "misterdownloadmanager.exe",
-      "mdm"
-    ],
-    [
-      "misterdownloadmanager-cli.exe",
-      "mdm-cli"
-    ]
-  ],
-  "shortcuts": [
-    [
-      "misterdownloadmanager.exe",
-      "Mister Download Manager"
-    ]
-  ],
-  "checkver": {
-    "github": "https://github.com/anefzaoui/misterdownloadmanager"
-  },
-  "autoupdate": {
+    "version": "0.6.1",
+    "description": "The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux.",
+    "homepage": "https://github.com/anefzaoui/misterdownloadmanager",
+    "license": "GPL-3.0",
+    "notes": "Portable build: data is stored in the 'data' folder next to the app. The browser extension is bundled in the 'extension' folder. CLI shim 'mdm' launches the download manager; 'mdm-cli' is the command-line interface.",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/MisterDownloadManager-$version-portable.zip",
-        "extract_dir": "MisterDownloadManager-$version-portable",
-        "hash": {
-          "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/SHA256SUMS.txt",
-          "regex": "$sha256\\s+MisterDownloadManager-$version-portable\\.zip"
+        "64bit": {
+            "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.1/MisterDownloadManager-0.6.1-portable.zip",
+            "hash": "75773fb74ca20b32b4a9e93ba78b358c8af4c5744f09605d946db48a1f991d75",
+            "extract_dir": "MisterDownloadManager-0.6.1-portable"
         }
-      }
+    },
+    "bin": [
+        [
+            "misterdownloadmanager.exe",
+            "mdm"
+        ],
+        [
+            "misterdownloadmanager-cli.exe",
+            "mdm-cli"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "misterdownloadmanager.exe",
+            "Mister Download Manager"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/anefzaoui/misterdownloadmanager"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/MisterDownloadManager-$version-portable.zip",
+                "extract_dir": "MisterDownloadManager-$version-portable",
+                "hash": {
+                    "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v$version/SHA256SUMS.txt",
+                    "regex": "$sha256\\s+MisterDownloadManager-$version-portable\\.zip"
+                }
+            }
+        }
     }
-  }
 }
