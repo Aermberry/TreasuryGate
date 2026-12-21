@@ -1,0 +1,27 @@
+{
+    "version": "0.13.0",
+    "description": "Research, create, automate — AI co-worker. Read and write files, sandboxed coding, browser use and MCP integration.",
+    "homepage": "https://github.com/khoj-ai/pipali",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/khoj-ai/pipali/releases/download/0.13.0/Pipali_0.13.0_x64-setup.exe",
+            "hash": "4619cb7c5ef1f61d11cbd4cebe00718986804b110f85920859a264013b61a655"
+        }
+    },
+    "bin": "pipali.exe",
+    "installer": {
+        "args": "/S /D=$dir"
+    },
+    "checkver": {
+        "github": "https://github.com/khoj-ai/pipali"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/khoj-ai/pipali/releases/download/$version/Pipali_$version_x64-setup.exe",
+                "hash": "4619cb7c5ef1f61d11cbd4cebe00718986804b110f85920859a264013b61a655"
+            }
+        }
+    }
+}
