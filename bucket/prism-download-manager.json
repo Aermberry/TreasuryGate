@@ -1,13 +1,13 @@
 {
-    "version": "1.4.3",
+    "version": "1.4.4",
     "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
     "homepage": "https://github.com/FortoGraphy/prism-download-manager",
     "license": "MIT",
     "notes": "Portable build: a 'portable.txt' marker keeps settings next to the app. The 'data' folder (settings, history, native messaging manifest) is persisted across updates by scoop. Start the app through the 'prism' shim or the Start Menu shortcut: both launch 'current\\prism.exe', so Prism registers the native messaging host with a version independent path and the browser extension stays connected after updates. Do not launch prism.exe from inside a version folder. The browser extension is bundled in the 'extension' folder.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.3/Prism-1.4.3-windows-x64-portable.zip",
-            "hash": "a3f97688dd4b34622b40c072e7ad2740b370dbed8ed4be756d10d86ddc458cc5"
+            "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.4/Prism-1.4.4-windows-x64-portable.zip",
+            "hash": "fd1c4c988f1b1ea613b8373083084cc5710427bf12d0d0bceafedc6096c8b9fc"
         }
     },
     "bin": "prism.exe",
