@@ -3,7 +3,7 @@
     "description": "Powerful download manager with multi-threaded acceleration, supporting HTTP, BT/Magnet, FTP, M3U8, MPEG-DASH and eD2k.",
     "homepage": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
     "license": "GPL-3.0-only",
-    "notes": "The command line tool is available as 'ghd'. Protocol handlers (magnet:, ed2k:, ftp://, thunder://, ...) and file associations (.torrent, .m3u8, .m3u, .mpd) are registered by the app itself on first run.",
+    "notes": "The command line tool is available as 'ghd'. Protocol handlers (magnet:, ed2k:, ftp://, thunder://, ...) and file associations (.torrent, .m3u8, .m3u, .mpd) are registered by the app itself on first run. They point at the app's own executable, so start the app once after an update to refresh them; starting it from the Start Menu shortcut keeps the registered path on the 'current' junction, which survives updates.",
     "architecture": {
         "64bit": {
             "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.7.0/Ghost-Downloader-v4.7.0-Windows-x86_64.zip",

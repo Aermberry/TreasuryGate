@@ -3,7 +3,7 @@
     "description": "The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux.",
     "homepage": "https://github.com/anefzaoui/misterdownloadmanager",
     "license": "GPL-3.0",
-    "notes": "Portable build: data is stored in the 'data' folder next to the app. The browser extension is bundled in the 'extension' folder. CLI shim 'mdm' launches the download manager; 'mdm-cli' is the command-line interface.",
+    "notes": "Portable build: data is stored in the 'data' folder next to the app. The browser extension is bundled in the 'extension' folder. CLI shim 'mdm' launches the download manager; 'mdm-cli' is the command-line interface. The 'data' folder is persisted across updates by scoop. Start the app through the 'mdm' shim or the Start Menu shortcut: both launch 'current\\misterdownloadmanager.exe', so the native messaging host keeps a version independent path. The browser extension needs one app start after an update, because the native messaging manifest is written on start.",
     "architecture": {
         "64bit": {
             "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.1/MisterDownloadManager-0.6.1-portable.zip",
@@ -11,6 +11,7 @@
             "extract_dir": "MisterDownloadManager-0.6.1-portable"
         }
     },
+    "persist": "data",
     "bin": [
         [
             "misterdownloadmanager.exe",
